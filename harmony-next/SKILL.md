@@ -41,6 +41,8 @@ Install/update entrypoints:
    - API, component, error, or code example: use `KITS.md`, `TASK_MAP.md`, and `INDEX.md`; do not read the DevEco playbooks.
    - Minimal project fixture, Empty Ability scaffold, HDC/uitest smoke app, or copyable HarmonyOS test project: use `references/quickStart/ets/minimal-project-scaffold.md` and `references/templates/empty-ability-app/`.
    - DevEco Studio IDE, plugins, local services, CodeGenie, MCP, LanceDB, `devecostudio://`, UxTestService, or offline UI/UX audit: read the IDE playbook.
+   - Build/schema failures, ArkTS compiler errors, startup crashes, or RDB callback `TypeError`: read `references/ideGuides/编译构建失败排查.md`. Do not guess API signatures from TypeScript or Node.js habits; verify against local schemas and bundled declarations.
+   - Signing failures (`9568320`, only `entry-default-unsigned.hap` produced), certificate/profile binding, or command-line signing config: read `references/ideGuides/应用签名指南.md` section 3.
    - HarmonyOS Command Line Tools download, archive install, PATH setup, or `codelinter -v` validation: read `references/ideGuides/独立命令行工具配置手册.md` and use `scripts/commandline_tools_manager.py`.
    - HarmonyOS Emulator, HVD, hdc, uitest, aa, bm, hilog, or hidumper automation: read the Emulator playbook.
    - ArkWeb/WebView DevTools forwarding, CDP `Runtime.evaluate`, or H5 bridge field-arrival proof: read `references/ideGuides/ArkWeb WebView CDP调试与字段到达证明.md`.
