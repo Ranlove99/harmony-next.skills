@@ -4215,6 +4215,7 @@ ideGuides/ArkWeb WebView CDP调试与字段到达证明.md
 ideGuides/DevEco Studio IDE私有接口与AI自动化.md
 ideGuides/DevEco模拟器私有接口与AI自动化.md
 ideGuides/命令行工具指南.md
+ideGuides/编译构建失败排查.md
 ideGuides/应用签名指南.md
 ideGuides/独立命令行工具配置手册.md
 ideGuides/调试与日志分析.md
